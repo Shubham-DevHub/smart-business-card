@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-status-open-bg: #E6F4EA;
+  --color-status-open-text: #137333;
+  --color-status-open-dot: #1E8E3E;
+  --color-status-closed-bg: #FCE8E6;
+  --color-status-closed-text: #A50E0E;
+  --color-status-closed-dot: #C5221F;
+
+  --color-google-star: #F4B400;
+  --color-google-star-bg: #FEF7E0;
+
+  --color-whatsapp-bg: #E7F8EE;
+  --color-whatsapp-accent: #128C7E;
+  --color-whatsapp-text: #075E54;
+
+  --color-instagram-orange: #F58529;
+  --color-instagram-pink: #DD2A7B;
+  --color-instagram-purple: #8134AF;
+  --color-instagram-bg: #FDF0F5;
+
+  --color-youtube-accent: #CC0000;
+  --color-youtube-bg: #FDECEC;
+  --color-youtube-text: #8C0000;
+
+  --color-facebook-accent: #1877F2;
+  --color-facebook-bg: #EBF3FF;
+  --color-facebook-text: #0C4DA2;
+
+  --color-light-primary: #432410;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #5D3A24;
+  --color-light-on-primary-container: #FFEDE5;
+
+  --color-light-secondary: #914C26;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDBCB;
+  --color-light-on-secondary-container: #341100;
+
+  --color-light-tertiary: #184B2C;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #B9EFC5;
+  --color-light-on-tertiary-container: #00210E;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+
+  --color-light-background: #FFF8F5;
+  --color-light-on-background: #231A12;
+
+  --color-light-surface: #FFF8F5;
+  --color-light-surface-dim: #E9D7CA;
+  --color-light-surface-bright: #FFF8F5;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF1E8;
+  --color-light-surface-container: #FEEADD;
+  --color-light-surface-container-high: #F8E5D8;
+  --color-light-surface-container-highest: #F2DFD2;
+
+  --color-light-on-surface: #231A12;
+  --color-light-surface-variant: #F2DFD6;
+  --color-light-on-surface-variant: #50443E;
+
+  --color-light-outline: #83746D;
+  --color-light-outline-variant: #D5C3BA;
+
+  --color-light-inverse-surface: #392E26;
+  --color-light-inverse-on-surface: #FFEEE2;
+
+  --font-display: var(--font-lato), "Lato", sans-serif;
+  --font-headline: var(--font-lato), "Lato", sans-serif;
+  --font-title: var(--font-poppins), "Poppins", sans-serif;
+  --font-body: var(--font-poppins), "Poppins", sans-serif;
+  --font-label: var(--font-poppins), "Poppins", sans-serif;
+  --font-mono: var(--font-spline-sans-mono), "Spline Sans Mono", monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html {
+  background-color: #FFF8F5;
+  color: #231A12;
+}
